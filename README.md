@@ -1,9 +1,3 @@
-Esse é o README padrão que o Flutter cria automaticamente. Podemos substituir inteiro.
-
-Pelo código que apareceu no seu print, já dá para ver que a calculadora trabalha com **NP1, NP2 e PIM**, usa os pesos `4 + 4 + 2`, calcula média e também tem `SharedPreferences` para persistência. Para não inventarmos funcionalidades, vou manter o README baseado no que sabemos do projeto.
-
-Substitua tudo por:
-
 # 🎓 Calculadora UNIP
 
 Aplicativo desenvolvido em **Flutter** para facilitar o cálculo e o acompanhamento das médias acadêmicas de alunos da UNIP.
